@@ -4,7 +4,7 @@ A two-panel file manager for macOS, with a modern Mac look.
 
 The name comes from the ancient Greek word Ζεύγμα (*zeûgma*): a pair, a yoke, a bridge.
 
-> **Beta.** 0.9.0 is the first release: try it on files you have a copy of.
+> **Beta.** Try it on files you have a copy of.
 
 > **This repository has no source code.** ZeugmaDF is not open source yet, so the code is not published here. The repository is for reporting problems and asking for changes.
 
@@ -28,10 +28,11 @@ xattr -d com.apple.quarantine /Applications/ZeugmaDF.app
 
 ## What it does
 
-- **Two panels** with full and brief views, quick view, info panel and directory tree. Function keys as buttons: F3 view, F4 edit, F5 copy, F6 move, F7 new folder, F8 delete to the Trash. **F1** lists all keys.
-- **Mouse and drag and drop:** between the panels and with Finder; right-click marks files.
-- **Archives as folders:** zip, 7z, rar and tar files; pack, unpack and convert them.
-- **Tools:** find by name or content, compare and synchronize folders, multi-rename, checksums, built-in viewer and editor.
+- **Two panels** with folder tabs, full and brief views, an info panel and a directory tree. Function keys as buttons: F3 view, F4 edit, F5 copy, F6 move, F7 new folder, F8 delete to the Trash. **F1** lists all keys.
+- **Mouse and drag and drop:** between the panels and with Finder. Right-click or ⌘-click marks files.
+- **Previews:** quick view and F3 show text, pictures, PDF, sound and film.
+- **Archives as folders:** zip, 7z, rar and tar files; pack, unpack and convert them. F4 edits files inside a zip or 7z.
+- **Tools:** find by name or content, compare and synchronize folders, multi-rename with a live preview and undo, checksums, built-in viewer and editor.
 - **Network shares** (SMB), bookmarks and Places, a command line and your own user menu.
 - **Retro disk images** (Atari ST, Amiga, Amstrad CPC, ZX Spectrum, Commodore 64, Atari 8-bit) open like folders.
 - **Your look:** light and dark themes, fonts, icon sets, sizes and colors.
@@ -42,9 +43,9 @@ If you like the Norton Commander look, see [ZeugmaDF Retro](https://github.com/d
 
 ## Screenshots
 
-**Brief view with quick view**
+**Quick view shows the picture under the cursor**
 
-![Brief view with quick view](screenshots/quickview.png)
+![Quick view shows the picture under the cursor](screenshots/quickview.png)
 
 **Pack files into zip, 7z or rar**
 
@@ -58,9 +59,9 @@ If you like the Norton Commander look, see [ZeugmaDF Retro](https://github.com/d
 
 ![Find files by name or content](screenshots/find.png)
 
-**Multi-rename with a preview**
+**Multi-rename shows the new names as you type**
 
-![Multi-rename with a preview](screenshots/multirename.png)
+![Multi-rename shows the new names as you type](screenshots/multirename.png)
 
 **The built-in editor**
 

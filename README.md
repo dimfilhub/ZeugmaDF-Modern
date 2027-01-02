@@ -35,7 +35,7 @@ xattr -d com.apple.quarantine /Applications/ZeugmaDF.app
 - **Tools:** find by name or content, compare and synchronize folders, multi-rename with a live preview and undo, checksums, built-in viewer and editor.
 - **Network shares** (SMB), bookmarks and Places, a command line and your own user menu.
 - **Retro disk images** (Atari ST, Amiga, Amstrad CPC, ZX Spectrum, Commodore 64, Atari 8-bit) open like folders.
-- **Your look:** light and dark themes, fonts, icon sets, sizes and colors.
+- **Your look:** a toolbar you can customize, light and dark themes, fonts, icon sets, sizes and colors.
 
 Optional: [7-Zip](https://www.7-zip.org) (`brew install sevenzip`) adds passwords and split archives. RAR support uses your own copy of `rar`; it is not included.
 
